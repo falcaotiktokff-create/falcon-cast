@@ -43,10 +43,11 @@
    > ⚠️ **Importante:** Mantenha a pasta `runtime/` e a pasta `assets/` sempre junto com o `FalconCast.exe`.
 
 ### 3. Escolha seu perfil e clique em Iniciar
-- **⚡ Zero-Delay Competitivo:** Melhor equilíbrio de latência mínima e nitidez para jogos (Free Fire, CODM, PUBG, Blood Strike, etc.).
-- **💎 Qualidade Extrema:** Bitrate elevado para gravação ou máxima fidelidade visual.
-- **📡 Direct Wi-Fi PRO:** Conecte 1 vez no cabo USB, clique em **Wi-Fi TCP/IP** para parear e jogue sem fio.
-- **🎬 Modo Filme:** 100 Mbps + VSync + Áudio estéreo + tela do celular apagada para assistir filmes e séries.
+*(O Keymapper Nativo vem desativado em todos os perfis, exceto no perfil **Para Jogos (Keymapper)**.)*
+- **⚡ Para Jogos:** Máxima qualidade sem perder nitidez e zero delay (Keymapper desativado).
+- **🎮 Para Jogos (Keymapper):** Mesmo motor zero-delay com **Keymapper Nativo já ativado** pronto para jogar com teclado e mouse.
+- **🎬 Para Filmes:** 100 Mbps + VSync + Áudio estéreo no PC + tela do celular apagada.
+- **📡 Modo Wi-Fi (Beta):** Conecte 1 vez no cabo USB, clique em **Wi-Fi TCP/IP** para parear e jogue sem fio.
 - **🔌 Só USB HUD (Sem Vídeo):** Usa seu mouse e teclado do PC direto no celular com zero atraso e sem transmitir vídeo.
 
 ---
